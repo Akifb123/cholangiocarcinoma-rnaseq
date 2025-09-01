@@ -1,0 +1,16 @@
+name: chole_rna
+channels:
+  - bioconda
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - fastqc
+  - multiqc
+  - sra-tools
+  - star
+  - subread
+  - samtools
+  - pandas
+  - matplotlib
+  - seaborn
